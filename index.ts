@@ -129,6 +129,7 @@ export interface SubtitleTrack {
   forced: boolean
   name?: string
   header?: string
+  url?: string
 }
 
 export interface PluginInfo {
